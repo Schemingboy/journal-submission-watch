@@ -1,0 +1,27 @@
+# 只收经过审阅的公开文件：下面白名单之外的一切都不进仓库。
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/LICENSE
+!/package.json
+!/manifest.json
+!/background.js
+!/popup.html
+!/popup.css
+!/popup.js
+!/docs/
+/docs/*
+!/docs/ARCHITECTURE.md
+!/lib/
+/lib/*
+!/lib/core.js
+!/icons/
+/icons/*
+!/icons/icon16.png
+!/icons/icon48.png
+!/icons/icon128.png
+!/tests/
+/tests/*
+!/tests/core.test.mjs

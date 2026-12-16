@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "投稿盯梢 · cbpt 采编系统作者中心",
+  "version": "0.1.0",
+  "description": "把你在知网采编系统作者中心的稿件状态页设成监视点，定时检查，有变化就桌面通知。复用浏览器已登录状态，不存密码。",
+  "permissions": ["alarms", "notifications", "storage", "scripting", "tabs", "downloads"],
+  "host_permissions": ["*://*.cbpt.cnki.net/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "投稿盯梢"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

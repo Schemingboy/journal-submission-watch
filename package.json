@@ -1,0 +1,6 @@
+{
+  "name": "journal-submission-watch",
+  "private": true,
+  "type": "module",
+  "description": "仅给 node 单测用（让 .js 按 ES module 解析）；Chrome 扩展本体不需要它"
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>投稿盯梢</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>投稿盯梢</h1>
+    <span class="muted">cbpt 采编系统 · 作者中心</span>
+  </header>
+
+  <section>
+    <div id="pageInfo" class="muted">读取当前标签页…</div>
+    <div class="row">
+      <button id="btnAdd" class="primary">盯住当前页</button>
+      <button id="btnScan">找可盯的页面</button>
+    </div>
+    <ul id="candidates" class="hidden"></ul>
+    <div id="status" class="muted"></div>
+  </section>
+
+  <section>
+    <div class="row between">
+      <strong>正在盯</strong>
+      <span id="lastRun" class="muted"></span>
+    </div>
+    <ul id="watchList"></ul>
+    <div class="row">
+      <button id="btnCheck">立即检查</button>
+      <button id="btnExport">导出记录</button>
+    </div>
+  </section>
+
+  <section>
+    <label for="schedule">检查频率</label>
+    <select id="schedule"></select>
+  </section>
+
+  <section>
+    <strong>最近记录</strong>
+    <ol id="historyList"></ol>
+  </section>
+
+  <footer>稿件状态靠这个浏览器里的登录态读取；插件不保存密码。</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

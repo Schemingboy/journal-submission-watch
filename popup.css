@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body {
+  width: 380px;
+  margin: 0;
+  padding: 12px;
+  font: 13px/1.5 "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  color: #222;
+  background: #fafafa;
+}
+header { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+h1 { font-size: 16px; margin: 0; }
+.muted { color: #888; font-size: 12px; }
+section { background: #fff; border: 1px solid #e3e3e3; border-radius: 6px; padding: 10px; margin-bottom: 8px; }
+.row { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.between { justify-content: space-between; align-items: center; }
+button {
+  border: 1px solid #c9c9c9; background: #fff; border-radius: 4px;
+  padding: 4px 10px; font-size: 12px; cursor: pointer;
+}
+button:hover { background: #f0f0f0; }
+button.primary { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
+button.primary:hover { background: #184c87; }
+button.danger { color: #b33; }
+ul, ol { list-style: none; margin: 6px 0 0; padding: 0; }
+li { padding: 6px 0; border-top: 1px solid #f0f0f0; }
+li:first-child { border-top: 0; }
+.w-name { font-weight: 600; word-break: break-all; }
+.w-meta { color: #888; font-size: 11px; margin-top: 2px; }
+.w-actions { display: flex; gap: 6px; margin-top: 4px; }
+.badge { display: inline-block; padding: 0 5px; border-radius: 3px; font-size: 11px; margin-left: 4px; }
+.badge.ok { background: #e6f4ea; color: #22733d; }
+.badge.changed { background: #fff4e0; color: #9a5b00; }
+.badge.login, .badge.error { background: #fdecea; color: #b3261e; }
+select { width: 100%; padding: 3px; }
+.hidden { display: none; }
+#historyList li { font-size: 12px; }
+.h-kind { color: #888; }
+footer { color: #999; font-size: 11px; text-align: center; }
+#candidates button { display: block; width: 100%; text-align: left; margin-top: 4px; }
+#toast { color: #1f5fa8; font-size: 12px; margin-top: 6px; }
