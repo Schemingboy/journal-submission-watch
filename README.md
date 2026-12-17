@@ -22,7 +22,7 @@
 
 ## 安装
 
-**直接下载**：到 [Releases](https://github.com/Schemingboy/journal-submission-watch/releases) 下载最新的 `journal-submission-watch-v0.1.0.zip`，解压（`manifest.json` 就在里面）。也可以用源码：`Code → Download ZIP`，或 `git clone`。
+**直接下载**：到 [Releases](https://github.com/Schemingboy/journal-submission-watch/releases) 下载最新的 `journal-submission-watch-vX.Y.Z.zip`，解压（`manifest.json` 就在里面）。也可以用源码：`Code → Download ZIP`，或 `git clone`。
 
 1. Chrome 地址栏打开 `chrome://extensions`（Edge 用 `edge://extensions`）
 2. 打开右上角「开发者模式」
