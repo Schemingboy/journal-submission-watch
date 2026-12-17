@@ -22,11 +22,12 @@
 
 ## 安装
 
-1. 下载本仓库（`Code → Download ZIP`，或 `git clone`）
-2. Chrome 地址栏打开 `chrome://extensions`（Edge 用 `edge://extensions`）
-3. 打开右上角「开发者模式」
-4. 点「加载已解压的扩展程序」，选中本仓库根目录（含 `manifest.json` 的那一层）
-5. 把图标固定到工具栏
+**直接下载**：到 [Releases](https://github.com/Schemingboy/journal-submission-watch/releases) 下载最新的 `journal-submission-watch-v0.1.0.zip`，解压（`manifest.json` 就在里面）。也可以用源码：`Code → Download ZIP`，或 `git clone`。
+
+1. Chrome 地址栏打开 `chrome://extensions`（Edge 用 `edge://extensions`）
+2. 打开右上角「开发者模式」
+3. 点「加载已解压的扩展程序」，选中上面解压出来的文件夹（含 `manifest.json` 的那一层）
+4. 把图标固定到工具栏
 
 ## 使用
 
